@@ -1,101 +1,170 @@
 
-# ImageLens - Image Analyzer
+# 🖼️ ImageLens — Image Analyzer
 
-## Project Overview
+A Python-based image analysis and processing application built using Streamlit, Pillow, NumPy and Matplotlib.
 
-ImageLens is a Python-based image analysis and processing
-application built using Streamlit.
+ImageLens allows users to upload images, inspect image properties, analyse RGB colour distributions, perform image transformations and download analysis reports.
 
-It allows users to upload images, analyse their properties,
-visualise colour distributions, apply transformations and
-download analysis reports.
+## 🚀 Features
 
-## Features
+### Image Analysis
+- Upload and preview images.
+- Detect image format and dimensions.
+- Calculate total pixels.
+- Calculate average RGB values.
+- Analyse colour distributions using histograms.
 
-- Image upload and preview
-- Image dimensions and format detection
-- RGB colour analysis
-- RGB colour histograms
-- Grayscale conversion
-- Image resizing
-- Image rotation
-- Centre cropping
-- Image pixel comparison
-- JSON report generation
-- CSV report generation
-- Download transformed images
-- Upload validation and size restrictions
+### Image Transformations
+- Convert images to grayscale.
+- Resize images.
+- Rotate images.
+- Crop images.
+- Download transformed images.
 
-## Technologies Used
+### Reports
+- Generate JSON reports.
+- Generate CSV reports.
+- Download reports directly from the web interface.
 
-- Python
-- Streamlit
-- Pillow
-- NumPy
-- Matplotlib
-- JSON
-- CSV
-- pathlib
-- unittest
+### Security
+- File format validation.
+- 10 MB upload limit.
+- Image dimension restrictions.
+- Error handling.
 
-## Project Structure
+### Desktop Application
+- Select images using a Tkinter file dialog.
+- Analyse image properties.
+- Compare original and transformed images.
+- Generate image reports.
 
+## 🛠️ Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| Python | Main programming language |
+| Streamlit | Web application interface |
+| Pillow | Image processing |
+| NumPy | Numerical image analysis |
+| Matplotlib | Colour histogram visualisation |
+| Tkinter | Desktop file selection |
+| JSON | Structured report generation |
+| CSV | Spreadsheet-compatible reports |
+| unittest | Automated testing |
+| Git and GitHub | Version control |
+
+## 📁 Project Structure
+
+```text
 ImageLens/
 │
-├── main.py
 ├── app.py
+├── main.py
+│
 ├── image_reader.py
 ├── analyzer.py
 ├── image_transformer.py
 ├── chart_generator.py
 ├── report_generator.py
+│
 ├── requirements.txt
+├── README.md
 ├── .gitignore
 │
 ├── test_analyzer.py
 ├── test_image_transformer.py
 ├── test_report_generator.py
 └── test_integration.py
+```
 
-## Installation
+## ⚙️ Installation
 
-Clone the repository:
+### 1. Clone the repository
 
-    git clone YOUR_GITHUB_REPOSITORY_URL
+```bash
+git clone https://github.com/sandesh575/ImageLens.git
+```
 
-Open the project folder:
+### 2. Open the project folder
 
-    cd ImageLens
+```bash
+cd ImageLens
+```
 
-Install dependencies:
+### 3. Create a virtual environment
 
-    python -m pip install -r requirements.txt
+Windows:
 
-## Run the Application
+```powershell
+python -m venv .venv
+```
 
-    python -m streamlit run app.py
+### 4. Activate the environment
 
-Open the local URL displayed in your terminal.
+```powershell
+.venv\Scripts\Activate.ps1
+```
 
-## Run Tests
+### 5. Install dependencies
 
-    python -m unittest discover -v
+```bash
+python -m pip install -r requirements.txt
+```
 
-## Output Files
+## ▶️ Running ImageLens
 
-- Processed PNG images
-- RGB histogram
-- JSON analysis report
-- CSV analysis report
+### Web Application
 
-## Security
+```bash
+python -m streamlit run app.py
+```
 
-ImageLens includes:
-- Upload size restrictions
-- Supported image format validation
-- Image dimension restrictions
-- Error handling
+Open the local URL displayed in the terminal.
 
-## Project Status
+### Desktop Application
 
-Development project. Features and documentation may evolve.
+```bash
+python main.py
+```
+
+## 🧪 Running Tests
+
+Run all automated tests:
+
+```bash
+python -m unittest discover -v
+```
+
+Individual test files:
+
+```bash
+python -m unittest -v test_analyzer
+python -m unittest -v test_image_transformer
+python -m unittest -v test_report_generator
+python -m unittest -v test_integration
+```
+
+## 📊 Generated Outputs
+
+ImageLens can generate:
+
+- Processed PNG images.
+- RGB colour histogram.
+- JSON analysis report.
+- CSV analysis report.
+
+## 🔐 Security and Limitations
+
+- Supports PNG, JPG, JPEG, BMP, GIF and WEBP uploads.
+- Web uploads are limited to 10 MB.
+- Image dimensions are limited to 40 million pixels.
+- Image processing depends on the capabilities of the installed libraries.
+- This version does not include user authentication or database storage.
+
+## 📌 Project Status
+
+ImageLens is a learning and portfolio project developed to explore Python programming, image processing, data analysis, modular software development and application testing.
+
+## 👨‍💻 Repository
+
+GitHub: https://github.com/sandesh575/ImageLens
