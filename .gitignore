@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+processed/
+color_histogram.png
+image_report.json
+image_report.csv
+.pytest_cache/
+.DS_Store
+Thumbs.db
